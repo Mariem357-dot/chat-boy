@@ -1,0 +1,22 @@
+{
+  "name": "app-medecin-darija",
+  "version": "1.0.0",
+  "description": "Application médicale avec Ollama en Darija",
+  "main": "server-ollama.js",
+  "scripts": {
+    "start": "node server-ollama.js",
+    "dev": "nodemon server-ollama.js"
+  },
+  "keywords": ["medical", "darija", "tunisia"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.15.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
